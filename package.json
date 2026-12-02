@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "NODE_ENV=production vite build --mode production"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.0",
