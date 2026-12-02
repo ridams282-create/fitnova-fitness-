@@ -2,7 +2,7 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   esbuild: {
-    jsx: 'automatic',
-    jsxDev: false
+    jsx: 'transform',
+    jsxInject: "import React from 'react'"
   }
 })
