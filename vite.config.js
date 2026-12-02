@@ -1,8 +1,9 @@
 import { defineConfig } from 'vite'
-import react from '@vitejs/plugin-react'
+
+process.env.NODE_ENV = 'production'
+
+const react = (await import('@vitejs/plugin-react')).default
 
 export default defineConfig({
-  plugins: [react()],
-  esbuild: { jsxDev: false },
-  define: { 'process.env.NODE_ENV': '"production"' }
+  plugins: [react()]
 })
